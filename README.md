@@ -2,7 +2,7 @@
 
 Developer Team Lead on Long Island. C# and React during the day. At night it's usually radio hardware, voxels, or an LLM wired into something that didn't ask for one.
 
-Three things I'm working on right now.
+Five things I'm working on right now.
 
 ---
 
@@ -40,6 +40,30 @@ A party card game in Unreal. Lobby codes, public games, and a Labs tab for the d
 Last boat afloat. Procedural islands and storm cells that wander the map, so the calm water keeps moving. Runs in the browser.
 
 `three.js` `TypeScript` `WebGL`
+
+</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/VYOHYKE.png" alt="VYOHYKE's zone designer: a canvas split into four numbered zones, zone 1 selected and assigned to chat, file and utilities panes, with split, remove, save and apply controls above."></td>
+<td width="50%"><img src="docs/RUOSTE.png" alt="RUOSTE's Spotify sidebar in VS Code: a Now Playing panel with transport controls and volume, and a library tree for Up Next, Playlists, Liked Songs and Devices."></td>
+</tr>
+<tr>
+<td valign="top">
+
+### VYOHYKE
+
+A zone layout designer for VS Code. Draw zones on the window, split and resize them by dragging, assign each one a role — chat, file, utilities — then apply it as the layout.
+
+`TypeScript` `VS Code Extension API` `Webview`
+
+</td>
+<td valign="top">
+
+### RUOSTE
+
+A Spotify sidebar for VS Code. Now Playing with transport and volume, quick search and device switching, and a library underneath — playlists, liked songs, devices. Ships in a dark theme (Ruoste, pictured) and a light one (Paperi).
+
+`TypeScript` `VS Code Extension API` `Spotify Web API`
 
 </td>
 </tr>
